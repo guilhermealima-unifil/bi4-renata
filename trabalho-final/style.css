@@ -1,3 +1,12 @@
+/* Aluno: Guilherme Murakami Alima */
+/* Trabalho final - Portfólio (estilo das 3 páginas) */
+
+/* Paleta de cores:
+   #F7EA81 Light Gold | #463C21 Dark Khaki | #6D3914 Walnut
+   #008BF8 Brilliant Azure | #F7F7F7 Bright Snow */
+
+/* Base */
+
 body {
   padding: 0;
   margin: 0;
@@ -444,6 +453,8 @@ button[type="submit"]:hover {
   text-shadow: 3px 3px 10px #000000;
 }
 
+/* Trajetória */
+
 .trajetoria h2 {
   display: flex;
   align-items: center;
@@ -730,7 +741,7 @@ footer p {
   font-size: 14px;
 }
 
-/* Tema escuro */
+/* Tema escuro (a classe "escuro" é colocada no body pelo JavaScript) */
 
 body.escuro {
   background-color: #463c21;
@@ -877,7 +888,7 @@ body.escuro {
   color: #f7ea81;
 }
 
-/* Telas médias */
+/* Responsividade: telas médias (até 1400px e 1250px) */
 
 @media (max-width: 1400px) {
   .apresentacao {
@@ -896,7 +907,7 @@ body.escuro {
   }
 }
 
-/* Celular */
+/* Responsividade: celular e tablet (até 900px) */
 
 @media (max-width: 900px) {
   .hero {
@@ -1115,7 +1126,7 @@ body.escuro {
   }
 }
 
-/* Celular pequeno */
+/* Responsividade: celular pequeno (até 450px e até 630px) */
 
 @media (max-width: 450px) {
   nav {

@@ -1,3 +1,6 @@
+<!-- Aluno: Guilherme Murakami Alima -->
+<!-- Trabalho final - Portfólio (página inicial) -->
+
 <!doctype html>
 <html lang="pt-BR">
   <head>
@@ -17,12 +20,18 @@
       rel="stylesheet"
     />
 
-    <link rel="shortcut icon" href="images/girassol-icon.png" type="image/png" />
+    <link
+      rel="shortcut icon"
+      href="images/girassol-icon.png"
+      type="image/png"
+    />
     <link rel="stylesheet" href="style.css" />
+    <!-- JavaScript: tema claro/escuro, animação ao rolar e formulário -->
     <script src="script.js" defer></script>
     <title>Início - Guilherme Alima</title>
   </head>
   <body>
+    <!-- Menu de navegação (igual nas 3 páginas) -->
     <header>
       <nav>
         <a href="./index.html" class="ativo">Início</a>
@@ -33,6 +42,7 @@
     </header>
 
     <main>
+      <!-- Hero: nome e foto de perfil -->
       <section class="hero">
         <div class="hero-text">
           <h1>GUILHERME ALIMA</h1>
@@ -45,8 +55,12 @@
         />
       </section>
 
+      <!-- Apresentação -->
       <section class="apresentacao revelar">
-        <img src="images/guilherme_retiro.jpg" alt="Foto de Guilherme sorrindo" />
+        <img
+          src="images/guilherme_retiro.jpg"
+          alt="Foto de Guilherme sorrindo"
+        />
 
         <div class="apresentacao-text">
           <h2>APRESENTAÇÃO.</h2>
@@ -76,6 +90,7 @@
         </div>
       </section>
 
+      <!-- Stack: tecnologias que utilizo -->
       <section class="stack revelar">
         <h2>STACK.</h2>
 
@@ -89,11 +104,17 @@
             <h3>CSS</h3>
           </div>
           <div class="stack-card">
-            <img src="images/javascript.webp" alt="Imagem da Logo do JavaScript" />
+            <img
+              src="images/javascript.webp"
+              alt="Imagem da Logo do JavaScript"
+            />
             <h3>JavaScript</h3>
           </div>
           <div class="stack-card">
-            <img src="images/typescript.png" alt="Imagem da Logo do TypeScript" />
+            <img
+              src="images/typescript.png"
+              alt="Imagem da Logo do TypeScript"
+            />
             <h3>TypeScript</h3>
           </div>
           <div class="stack-card">
@@ -105,7 +126,10 @@
             <h3>NextJS</h3>
           </div>
           <div class="stack-card">
-            <img src="images/tailwind.jpg" alt="Imagem da Logo do Tailwind CSS" />
+            <img
+              src="images/tailwind.jpg"
+              alt="Imagem da Logo do Tailwind CSS"
+            />
             <h3>TailwindCSS</h3>
           </div>
           <div class="stack-card">
@@ -139,6 +163,7 @@
         </div>
       </section>
 
+      <!-- Contato: links externos (abrem em nova aba) e formulário -->
       <section class="links revelar">
         <div class="contato">
           <h2>Entre em Contato.</h2>
@@ -177,6 +202,9 @@
           </ul>
         </div>
 
+        <!-- O formulário NÃO funciona de verdade: ele não envia nada para
+             nenhum servidor (o GitHub Pages não tem back-end). O JavaScript
+             só valida os campos e mostra uma mensagem na tela. -->
         <form id="formulario">
           <h2>Faça um comentário</h2>
           <div class="div-input">
@@ -201,6 +229,7 @@
       </section>
     </main>
 
+    <!-- Rodapé (igual nas 3 páginas) -->
     <footer>
       <p>© 2026 Guilherme Alima. Todos os direitos reservados.</p>
       <p>Desenvolvido com HTML, CSS e JavaScript.</p>

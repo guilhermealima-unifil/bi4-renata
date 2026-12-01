@@ -773,6 +773,19 @@ body.escuro {
   color: #f7ea81;
 }
 
+.escuro .direita {
+  border-right-color: #f7f7f7;
+}
+
+.escuro .esquerda {
+  border-left-color: #f7f7f7;
+}
+
+.escuro a:focus-visible,
+.escuro button:focus-visible {
+  outline-color: #f7f7f7;
+}
+
 .escuro .eagle hr {
   border-top: 2px solid #f7ea81;
 }
@@ -790,7 +803,7 @@ body.escuro {
 }
 
 .escuro .stack h2 {
-  color: #008bf8;
+  color: #f7f7f7;
 }
 
 .escuro .stack h3 {
@@ -807,7 +820,11 @@ body.escuro {
 }
 
 .escuro .skill-icone {
-  background-color: #008bf8;
+  background-color: #f7f7f7;
+}
+
+.escuro .skill-icone img {
+  filter: none;
 }
 
 .escuro .experiencia .empresa {
@@ -826,7 +843,7 @@ body.escuro {
 }
 
 .escuro .contato a:hover {
-  color: #008bf8;
+  color: #f7f7f7;
 }
 
 .escuro #mensagem-form.sucesso {
